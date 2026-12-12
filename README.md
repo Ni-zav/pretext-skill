@@ -43,3 +43,19 @@ Use this skill when the request mentions any of the following:
 
 If the output only needs a correct text layout, do not add scene complexity.
 If the output needs a screen-recordable artifact, add Three.js only where it gives the text system a real advantage.
+
+## Quick start
+
+Install manually in a compatible coding agent's skill directory, for example:
+
+```sh
+git clone https://github.com/Ni-zav/pretext-skill.git ~/.claude/skills/pretext
+```
+
+For other agents, use their documented skill location and inspect the files before enabling. Install the upstream Pretext package in the target JavaScript project according to its current documentation. This repository supplies instructions and snippets, not a prebuilt application.
+
+Try measuring a paragraph at several widths and compare line count and height against rendered text with fonts loaded. Next try obstacle-aware layout. Add Three.js only for genuine spatial interaction. Use [EXAMPLES.md](EXAMPLES.md) and [CHECKLIST.md](CHECKLIST.md).
+
+## Demo verification
+
+Record upstream version, browser, font, expected and observed layout before publishing visual samples. Existing snippets are not a verified packaged demo. Confirm code and asset licensing before redistribution; this documentation change assigns no license.
